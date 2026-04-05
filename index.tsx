@@ -30,7 +30,9 @@ function CacheStats(props: { api: TuiPluginApi; session_id: string }) {
   const isHit = createMemo(() => {
     const last = lastAssistant();
     if (!last) return false;
-    return last.tokens.cache.read > 0;
+    const total = last.tokens.input + last.tokens.cache.read;
+    if (total === 0) return false;
+    return last.tokens.cache.read / total >= 0.01;
   });
 
   const lastPercent = createMemo(() => {
