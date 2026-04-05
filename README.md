@@ -4,9 +4,10 @@ OpenCode TUI plugin that displays LLM cache hit statistics in the sidebar.
 
 ## Install
 
-```bash
-opencode plugin add oc-plugin-cache-stats
-```
+In OpenCode, press `Ctrl+P` to open the command palette, then:
+
+1. Select "Install plugin"
+2. Enter `oc-plugin-cache-stats`
 
 ## Usage
 
